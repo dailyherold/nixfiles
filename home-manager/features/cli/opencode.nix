@@ -98,7 +98,7 @@
             apiKey = inputs.nix-secrets.apis.sembiBifrostKey;
           };
           # IDs, limits and prices (USD per 1M tokens) from Bifrost's /v1/models,
-          # 2026-11-10. Latest generation per tier only. Gemma 3 and Llama 3.3 are
+          # 2026-12-27. Latest generation per tier only. Gemma 3 and Llama 3.3 are
           # omitted: they emit tool calls as text, not tool_calls.
           models = {
             # Anthropic
@@ -168,11 +168,11 @@
                 cache_write = 1.375;
               };
             };
-            "bedrock/us.openai.gpt-6.1-sol" = {
-              name = "sembi-gpt-6.1-sol";
+            "bedrock/us.openai.gpt-6.2-sol" = {
+              name = "sembi-gpt-6.2-sol";
               limit = {
                 context = 1050000;
-                output = 131072;
+                output = 128000;
               };
               cost = {
                 input = 2.2;
